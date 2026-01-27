@@ -7,8 +7,8 @@ value=int(input('''
 
 def commit(msg):
     subprocess.run("git add .",shell=True)
-    subprocess.run(f'git commit -m "{msg}"',shell=True)
-    subprocess.run("git push")
+    subprocess.run(["git","commit","-m",msg])
+    subprocess.run(["git","push"])
 
 def intializing():
     with open(".gitignore",'w') as file:
